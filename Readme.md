@@ -1,73 +1,45 @@
 # Thiago Gabriel
 
-Desenvolvedor focado em **Front-end** e **Product Design**, com interesse em construir aplicações web escaláveis, bem estruturadas e centradas no usuário.
+**Desenvolvedor Front-end e Product Designer. Construo aplicações web, do protótipo no Figma ao código.**
 
----
+Estudante de Engenharia de Software na UniEVANGÉLICA (conclusão prevista para dez/2027), na FTT (Fábrica de Tecnologias Turing) desde 2024 e cofundador da MediTrack.
 
-## 🚀 Sobre mim
+## Projetos em destaque
 
-Atuo no desenvolvimento de interfaces modernas e na criação de experiências digitais eficientes, combinando código e design para entregar produtos consistentes.
+### 🩺 MediTrack | Adesão ao tratamento
+Plataforma que envia lembretes de medicamentos pelo WhatsApp e acompanha a adesão em um dashboard web. Startup incubada na UniEVANGÉLICA, com o projeto validado em ambiente ambulatorial.
 
-- 💻 Stack principal: React, Next, JavaScript, Figma
-- 🎨 Product Design com foco em UX
-- ⚙️ Experiência com metodologias ágeis (Scrum)
-- 🚀 Fundador de projetos com foco em tecnologia
+- Interface em Next.js e API REST em FastAPI, desenvolvidas em equipe
+- Autenticação JWT, integração com Twilio e deploy em Vercel e Railway
 
----
+`Next.js` `TypeScript` `Tailwind CSS` `FastAPI` `PostgreSQL` `Twilio`
 
-## 🧩 Projetos em destaque
+### ❤️ Saúde cardiovascular (Life's Essential 8) | Iniciação científica
+Sistema full-stack de avaliação da saúde cardiovascular baseado no Life's Essential 8.
 
-### 🩺 MediTrack — Plataforma de Adesão ao Tratamento
+`React` `FastAPI` `PostgreSQL`
 
-Sistema desenvolvido para auxiliar no acompanhamento de pacientes, com envio automatizado de lembretes de medicamentos via WhatsApp e monitoramento da adesão ao tratamento.
+### 📋 Gestão de atendimentos via WhatsApp | Código privado
+Dashboard integrado a um chatbot, desenvolvido em equipe para a UniEVANGÉLICA.
 
-✅ Projeto já testado e validado em ambiente ambulatorial com pacientes de diferentes faixas etárias.
+- Front-end em React e colaboração no design de produto
 
-**Minha atuação:**
+`React` `TypeScript` `Prisma` `PostgreSQL` `Redis` `Figma`
 
-* Desenvolvimento full stack da aplicação
-* Criação da interface web com Next.js
-* Desenvolvimento da API REST com FastAPI
-* Integração com API oficial do WhatsApp via Twilio
-* Implementação de autenticação JWT
-* Modelagem e integração com banco PostgreSQL
-* Deploy e configuração de infraestrutura
+## Em desenvolvimento
+- **TEA Rotina:** plataforma para organizar rotinas escolares e familiares de estudantes com TEA (`FastAPI`, `Next.js`, `Flutter`)
 
-**Stack:** Next.js, React, TypeScript, Tailwind CSS, FastAPI, PostgreSQL, Twilio API, JWT, Vercel, Railway, Cloudflare
+## Conquistas
+- 🥇 1º lugar no AgroStartup Summit 2026
+- 🏆 Vencedor do ELEVE 2026 (Hub Goiás / SECTI-GO)
+- 🏆 Vencedor de hackathons da UniEVANGÉLICA (2025 e 2026)
+- 🥈 2º lugar no Desafio AgroStartup 2025
+- 🥈 2º lugar na 12ª Olimpíadas de Empreendedorismo Universitário da UFG
 
----
+## Stack
+**Front-end:** React, Next.js, Angular, TypeScript, JavaScript, Tailwind CSS  
+**Back-end e dados:** Python, FastAPI, PostgreSQL  
+**Design e processo:** Figma, Git/GitHub, Scrum, Kanban
 
-### 📋 Plataforma de Gestão de Atendimentos *(Projeto Privado)*
-
-Sistema desenvolvido em equipe para centralizar e organizar demandas recebidas via WhatsApp, permitindo melhor gestão e acompanhamento por parte da coordenação.
-
-🔒 Código privado (projeto empresarial)
-
-**Minha atuação:**
-
-* Desenvolvimento front-end com React
-* Estruturação de componentes e organização da interface
-* Colaboração no design de produto (UX/UI)
-* Integração com fluxo de mensagens
-
-**Stack:** React, TypeScript, JavaScript, Prisma, PostgreSQL, Redis, Figma
-
----
-
-## 🛠️ Tecnologias
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05033?logo=git&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
-
----
-
-## 📫 Contato
-
-- LinkedIn: https://www.linkedin.com/in/thiagogabriel10  
-- Instagram: https://instagram.com/thiagogabriel.7
+## Contato
+[LinkedIn](https://www.linkedin.com/in/thiagogabriel10) · [E-mail](mailto:thiagogab.20@gmail.com)

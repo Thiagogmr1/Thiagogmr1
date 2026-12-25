@@ -78,15 +78,14 @@ Winner of ELEVE 2026 and UniEVANGÉLICA hackathons (2025–26); 1st place at Agr
 ## GitHub activity
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Thiagogmr1&show_icons=true&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=C9D4E5&icon_color=22D3EE" alt="GitHub contribution and repository statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Thiagogmr1&layout=compact&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=C9D4E5" alt="Most-used languages across public repositories" />
+  <img height="170" src="profile/stats.svg" alt="GitHub statistics" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=Thiagogmr1&hide_border=true&background=0B1020&ring=22D3EE&fire=38BDF8&currStreakLabel=67E8F9&sideLabels=C9D4E5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="GitHub contribution streak" />
 </p>
 
 ## Contact
 
 <p>
   <a href="https://thiagogabrieldev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B1020?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://github.com/Thiagogmr1"><img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/thiagogabriel10"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:thiagogab.20@gmail.com"><img src="https://img.shields.io/badge/Email-164E63?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>

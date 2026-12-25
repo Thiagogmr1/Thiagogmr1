@@ -8,6 +8,8 @@
 </p>
 
 <p align="center">
+  <a href="https://thiagogabrieldev.vercel.app/">Portfolio</a>
+  &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/thiagogabriel10">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="mailto:thiagogab.20@gmail.com">Email</a>
@@ -83,6 +85,7 @@ Winner of ELEVE 2026 and UniEVANGÉLICA hackathons (2025–26); 1st place at Agr
 ## Contact
 
 <p>
+  <a href="https://thiagogabrieldev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0B1020?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://github.com/Thiagogmr1"><img src="https://img.shields.io/badge/GitHub-0B1020?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/thiagogabriel10"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:thiagogab.20@gmail.com"><img src="https://img.shields.io/badge/Email-164E63?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>

@@ -32,19 +32,19 @@ A medication-adherence platform that helps clinicians manage prescriptions and s
 **Stack:** Next.js · TypeScript · Tailwind CSS · FastAPI · PostgreSQL · Twilio  
 [Web app](https://github.com/Thiagogmr1/Frontend-MediTrack) · [API](https://github.com/Thiagogmr1/Backend-MediTrack)
 
-### [TEA Rotina](https://github.com/Thiagogmr1/tea-rotina-web) · Inclusive education
-
-A platform designed to help families and schools organize routines for students with autism (TEA). The public project includes web and API repositories, plus a Flutter mobile starter.
-
-**Web/API:** Next.js · TypeScript · FastAPI  
-[Web](https://github.com/Thiagogmr1/tea-rotina-web) · [Mobile starter](https://github.com/Thiagogmr1/tea-rotina-app) · [API](https://github.com/Thiagogmr1/tea-rotina-backend)
-
 ### [NATSA](https://github.com/Thiagogmr1/Life-s-Essential-8) · Cardiovascular research
 
 A scientific research project building a cardiovascular health assessment application based on the American Heart Association’s Life’s Essential 8 framework.
 
 **Stack:** React · Vite · FastAPI · Python · PostgreSQL  
 [Repository](https://github.com/Thiagogmr1/Life-s-Essential-8)
+
+### [TEA Rotina](https://github.com/Thiagogmr1/tea-rotina-web) · Inclusive education
+
+A platform designed to help families and schools organize routines for students with autism (TEA). The public project includes web and API repositories, plus a Flutter mobile starter.
+
+**Web/API:** Next.js · TypeScript · FastAPI  
+[Web](https://github.com/Thiagogmr1/tea-rotina-web) · [Mobile starter](https://github.com/Thiagogmr1/tea-rotina-app) · [API](https://github.com/Thiagogmr1/tea-rotina-backend)
 
 ### [ServiceHub](https://github.com/Thiagogmr1/ServiceHub) · Software engineering
 

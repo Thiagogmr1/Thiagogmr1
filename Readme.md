@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-banner.svg" alt="Thiago Gabriel — Software Engineering, Product Development" width="100%" />
+  <img src="assets/profile-banner.svg" alt="Thiago Gabriel, Software Engineering" width="100%" />
 </p>
 
 <p align="center">

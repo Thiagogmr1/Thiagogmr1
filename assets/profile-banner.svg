@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+  <defs>
+    <linearGradient id="background" x1="48" y1="20" x2="1160" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#102A43"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="0" x2="940" y2="240" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67E8F9"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" stroke="#94A3B8" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="300" rx="24" fill="url(#grid)"/>
+  <path d="M0 246H520L582 184H730" stroke="url(#accent)" stroke-opacity=".52" stroke-width="1.5"/>
+  <path d="M870 300V245L956 159H1200" stroke="url(#accent)" stroke-opacity=".34" stroke-width="1.5"/>
+  <circle cx="730" cy="184" r="4" fill="#67E8F9"/>
+  <circle cx="956" cy="159" r="4" fill="#67E8F9"/>
+  <rect x="72" y="70" width="4" height="124" rx="2" fill="url(#accent)"/>
+  <text x="102" y="125" fill="#F1F5F9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="44" font-weight="700" letter-spacing="1.8">THIAGO GABRIEL</text>
+  <text x="104" y="165" fill="#A5F3FC" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="500" letter-spacing="3.2">SOFTWARE ENGINEERING · PRODUCT DEVELOPMENT</text>
+  <text x="104" y="202" fill="#94A3B8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" letter-spacing=".4">Health tech  /  Research software  /  Digital products</text>
+  <g fill="#67E8F9" fill-opacity=".7">
+    <circle cx="1060" cy="78" r="3"/>
+    <circle cx="1094" cy="78" r="3"/>
+    <circle cx="1128" cy="78" r="3"/>
+    <circle cx="1060" cy="112" r="3"/>
+    <circle cx="1094" cy="112" r="3"/>
+    <circle cx="1128" cy="112" r="3"/>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="298.5" rx="23.25" stroke="#67E8F9" stroke-opacity=".18" stroke-width="1.5"/>
+</svg>

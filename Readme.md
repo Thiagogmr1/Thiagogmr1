@@ -4,7 +4,7 @@
 
 <p align="center">
   <strong>Software Engineering Student · Front-end Developer · Product Designer</strong><br />
-  Building digital products across health technology, research, and software engineering.
+  Building full-stack digital products across health tech, scientific research, and inclusive software.
 </p>
 
 <p align="center">
@@ -19,63 +19,53 @@
 
 ## About
 
-I’m a **6th-semester Software Engineering student at UniEVANGÉLICA** and a **Front-end Development Intern and Product Designer at FTT (Fábrica de Tecnologias Turing)**, my university’s software factory. I’m also a co-founder of **MediTrack**, a university-incubated health-tech startup.
+I’m a Software Engineering undergraduate at **UniEVANGÉLICA** (expected graduation: Dec 2027) working as a **Front-end Development Intern & Product Designer** at **FTT (Fábrica de Tecnologias Turing)**, our university’s software factory.
 
-My work spans digital product development and scientific research. I’m a **CNPq scholarship holder** working on **NATSA**, software for cardiovascular health assessment.
+- **Startups & Product:** Co-founder and developer at **MediTrack** (university-incubated health-tech startup).
+- **Research:** **CNPq scholarship holder** developing **NATSA**, a cardiovascular health assessment platform.
+- **Focus:** Accessible UI/UX, scalable web applications, and product-driven engineering.
 
-## Selected projects
+## Selected Projects
 
-### [MediTrack](https://github.com/Thiagogmr1/Frontend-MediTrack) · Health tech
-
-A medication-adherence platform that helps clinicians manage prescriptions and supports patients with treatment tracking and WhatsApp reminders. A university-incubated startup project.
-
+### [MediTrack](https://github.com/Thiagogmr1/Frontend-MediTrack) — Health Tech · *Startup*
+A medication-adherence platform helping clinicians manage prescriptions and supporting patients with treatment tracking and automated WhatsApp reminders. Incubated at UniEVANGÉLICA and validated in outpatient usability testing.  
 **Stack:** Next.js · TypeScript · Tailwind CSS · FastAPI · PostgreSQL · Twilio  
-[Web app](https://github.com/Thiagogmr1/Frontend-MediTrack) · [API](https://github.com/Thiagogmr1/Backend-MediTrack)
+[Web App](https://github.com/Thiagogmr1/Frontend-MediTrack) · [API](https://github.com/Thiagogmr1/Backend-MediTrack)
 
-### [NATSA](https://github.com/Thiagogmr1/Life-s-Essential-8) · Cardiovascular research
-
-A scientific research project building a cardiovascular health assessment application based on the American Heart Association’s Life’s Essential 8 framework.
-
+### [NATSA](https://github.com/Thiagogmr1/Life-s-Essential-8) — Cardiovascular Research · *CNPq*
+A scientific research system implementing the American Heart Association’s **Life’s Essential 8** framework for digital cardiovascular health assessment.  
 **Stack:** React · Vite · FastAPI · Python · PostgreSQL  
 [Repository](https://github.com/Thiagogmr1/Life-s-Essential-8)
 
-### [TEA Rotina](https://github.com/Thiagogmr1/tea-rotina-web) · Inclusive education
+### [TEA Rotina](https://github.com/Thiagogmr1/tea-rotina-web) — Inclusive Education
+A platform designed to help families and schools organize daily routines for students with autism (TEA), spanning web, API, and a Flutter mobile starter.  
+**Stack:** Next.js · TypeScript · FastAPI · Flutter  
+[Web](https://github.com/Thiagogmr1/tea-rotina-web) · [Mobile Starter](https://github.com/Thiagogmr1/tea-rotina-app) · [API](https://github.com/Thiagogmr1/tea-rotina-backend)
 
-A platform designed to help families and schools organize routines for students with autism (TEA). The public project includes web and API repositories, plus a Flutter mobile starter.
-
-**Web/API:** Next.js · TypeScript · FastAPI  
-[Web](https://github.com/Thiagogmr1/tea-rotina-web) · [Mobile starter](https://github.com/Thiagogmr1/tea-rotina-app) · [API](https://github.com/Thiagogmr1/tea-rotina-backend)
-
-### [ServiceHub](https://github.com/Thiagogmr1/ServiceHub) · Software engineering
-
-A REST API for a service marketplace, covering client and provider accounts, service listings, bookings, and authentication.
-
+### [ServiceHub](https://github.com/Thiagogmr1/ServiceHub) — Software Engineering
+A REST API for a service marketplace covering client and provider accounts, service listings, bookings, and authentication.  
 **Stack:** Java 21 · Spring Boot · PostgreSQL · Docker  
 [Repository](https://github.com/Thiagogmr1/ServiceHub)
 
 ## Recognition
 
-Winner of ELEVE 2026 and UniEVANGÉLICA hackathons (2025–26); 1st place at AgroStartup Summit 2026; 2nd place at AgroStartup 2025 and the 12th UFG University Entrepreneurship Olympiad.
+- **2026** — Winner, **ELEVE 2026** (Hub Goiás) & **III Prêmio Schaeffer de Excelência Tecnológica**
+- **2026** — 1st Place, **AgroStartup Summit 2026**
+- **2025–2026** — 1st Place, **UniEVANGÉLICA Hackathons**
+- **2025–2026** — 2nd Place, **AgroStartup 2025** & **12th UFG University Entrepreneurship Olympiad**
 
-## Technologies
+## Tech Stack
 
-**Front-end**
-
+**Front-end**  
 <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,angular,html,css,tailwind&theme=dark" alt="React, Next.js, TypeScript, JavaScript, Angular, HTML, CSS, Tailwind CSS" />
 
-**Back-end**
-
+**Back-end**  
 <img src="https://skillicons.dev/icons?i=python,fastapi,java,spring&theme=dark" alt="Python, FastAPI, Java, Spring Boot" />
 
-**Data**
+**Data & Tools**  
+<img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,docker,figma&theme=dark" alt="PostgreSQL, MySQL, Git, GitHub, Docker, Figma" />
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql&theme=dark" alt="PostgreSQL, MySQL" />
-
-**Tools & application development**
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,figma&theme=dark" alt="Git, GitHub, Docker, Figma" />
-
-## GitHub activity
+## GitHub Activity
 
 <p align="center">
   <img height="170" src="profile/stats.svg" alt="GitHub statistics" />
